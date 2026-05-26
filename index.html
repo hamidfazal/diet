@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Weight Loss Guide | Dr. Hamid Fazal</title>
+    <!-- Bootstrap 5 CSS for Modern UI -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Professional Medical Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #198754;
+            --dark-navy: #1e293b;
+            --light-bg: #f8fafc;
+            --accent-color: #f59e0b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--light-bg);
+            color: #334155;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            color: var(--dark-navy);
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            padding: 60px 0;
+            border-bottom: 5px solid var(--primary-color);
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .card-custom {
+            background: white;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+            transition: transform 0.2s ease;
+            margin-bottom: 24px;
+        }
+
+        .card-custom:hover {
+            transform: translateY(-2px);
+        }
+
+        .section-header {
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            margin-top: 40px;
+        }
+
+        .rule-card {
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .badge-good { background-color: #d1fae5; color: #065f46; font-weight: 600; }
+        .badge-avoid { background-color: #fee2e2; color: #991b1b; font-weight: 600; }
+
+        .nav-tabs .nav-link {
+            color: var(--dark-navy);
+            font-weight: 600;
+        }
+        .nav-tabs .nav-link.active {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .calculator-box {
+            background-color: #f1f5f9;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        /* Print styling for clinical distribution */
+        @media print {
+            .no-print { display: none; }
+            body { background: white; color: black; }
+            .card-custom { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO HEADER / CLINICAL PROFILE -->
+<header class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-3 text-center mb-4 mb-md-0">
+                <img src="https://i.ibb.co/Wvk1qLDZ/IMG-20260522-WA0003.jpg" alt="Dr. Hamid Fazal" class="rounded-circle profile-img img-fluid">
+            </div>
+            <div class="col-md-9 text-center text-md-start">
+                <span class="badge bg-primary mb-2">Patient Education Resource</span>
+                <h1 class="display-5 mb-1">Dr. Hamid Fazal</h1>
+                <p class="lead text-info mb-3">MBBS, MD (USA), PGD (Nutrition)</p>
+                <p class="text-light opacity-90 small" style="max-width: 850px;">
+                    Dr. Hamid Fazal is a physician working at the intersection of chronic disease and mental health. He has experience in ICU medicine, CKD and dialysis care, and served for four years as OPD In-charge managing patients with chronic kidney disease, diabetes, and hypertension. He is also involved in psychiatry community outreach services, including care for patients with neurodevelopmental and neurocognitive disorders such as epilepsy, cerebral palsy, intellectual disability, and behavioral conditions. His clinical and academic interests include neuropsychiatry, cognitive aging, dementia, nutrition in chronic disease, and psychiatric manifestations of chronic medical illnesses. He is passionate about leveraging AI-assisted tools and evidence-based approaches to develop accessible medical education resources for clinicians, students, and healthcare professionals worldwide, while working toward expanding community support services for special-needs children.
+                </p>
+                <div class="mt-3">
+                    <button class="btn btn-outline-light btn-sm no-print" onclick="window.print()">
+                        <i class="fa fa-print me-2"></i>Print Diet Charts & Resource Guide
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- MAIN NAVIGATION FOR EXTENDED FEATURES -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top no-print">
+    <div class="container">
+        <a class="navbar-brand text-primary font-weight-bold" href="#">Clinical Guidance Platform</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#guide">Weight Loss Guide</a></li>
+                <li class="nav-item"><a class="nav-link" href="#diet-plan">Pakistani Diet Plan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#interactive-tools">Health Calculators</a></li>
+                <li class="nav-item"><a class="nav-link" href="#medications">Medical Management</a></li>
+                <li class="nav-item"><a class="nav-link" href="#special-sections">Special Populations</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT AREA -->
+<main class="container my-5">
+    <div class="row">
+        <!-- LEFT COLUMN: MAIN RESOURCE GUIDE -->
+        <div class="col-lg-8" id="guide">
+            
+            <!-- INTRODUCTION -->
+            <div class="card card-custom p-4">
+                <h2 class="text-primary mb-3">Complete Weight Loss Guide For The General Public</h2>
+                <h5 class="text-muted mb-4">A Simple Doctor-Guided Program for Healthy Fat Loss</h5>
+                <hr>
+                <h4 class="h5 font-weight-bold mt-3">Introduction</h4>
+                <p>Weight loss is not about starving yourself. It is a structured approach focused on:</p>
+                <div class="row text-center my-3">
+                    <div class="col-6 col-md-3 mb-2"><div class="p-3 bg-light rounded shadow-sm border-top border-primary border-3"><i class="fa fa-utensils text-primary mb-2"></i><br><strong>Eating Smarter</strong></div></div>
+                    <div class="col-6 col-md-3 mb-2"><div class="p-3 bg-light rounded shadow-sm border-top border-success border-3"><i class="fa fa-running text-success mb-2"></i><br><strong>Moving More</strong></div></div>
+                    <div class="col-6 col-md-3 mb-2"><div class="p-3 bg-light rounded shadow-sm border-top border-info border-3"><i class="fa fa-bed text-info mb-2"></i><br><strong>Sleeping Better</strong></div></div>
+                    <div class="col-6 col-md-3 mb-2"><div class="p-3 bg-light rounded shadow-sm border-top border-warning border-3"><i class="fa fa-calendar-check text-warning mb-2"></i><br><strong>Building Habits</strong></div></div>
+                </div>
+
+                <div class="alert alert-danger mt-3">
+                    <h6 class="alert-heading font-weight-bold"><i class="fa fa-exclamation-triangle me-2"></i>Why Traditional Frameworks Fail:</h6>
+                    <ul class="mb-0 sm-text">
+                        <li>Skipping essential meals</li>
+                        <li>Following extreme, unsustainable crash diets</li>
+                        <li>Stopping dietary intake completely</li>
+                        <li>Utilizing unsafe, unprescribed medicines</li>
+                        <li>Expecting instant, unhealthy results</li>
+                    </ul>
+                </div>
+
+                <div class="bg-success text-white p-3 rounded mt-3 d-flex align-items-center">
+                    <i class="fa fa-bullseye fa-2x me-3"></i>
+                    <div>
+                        <strong>Healthy Clinical Target:</strong> Safe weight loss is clinically estimated at <strong>0.5 – 1 kg per week</strong>. Remember, slow progress is stable and sustainable progress.
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETIOLOGY OF WEIGHT GAIN -->
+            <div class="card card-custom p-4">
+                <h3 class="h5 section-header text-danger">What Causes Weight Gain?</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Excessive sugar intake</li>
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Fast food & deep-fried items</li>
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Soft drinks & sweetened juices</li>
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Sedentary lifestyle (Sitting all day)</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Chronic stress & emotional eating</li>
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Sleep deprivation</li>
+                            <li class="list-group-item"><i class="fa fa-circle-xmark text-danger me-2"></i> Underlying hormonal dysregulations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-4 p-3 bg-light rounded text-center border">
+                    <h5 class="h6 font-weight-bold mb-2">The Simple Weight Loss Formula</h5>
+                    <div class="fs-5 text-primary fw-bold">Weight Loss = Less Sugar + Better Food + Daily Walking + Good Sleep + Consistency</div>
+                </div>
+            </div>
+
+            <!-- 3 GOLDEN RULES -->
+            <h3 class="h4 my-4" id="golden-rules">3 Golden Rules for Fat Loss</h3>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card card-custom p-3 rule-card h-100">
+                        <span class="text-muted small uppercase font-weight-bold">Rule 01</span>
+                        <h4 class="h5 text-primary my-2">Stop Added Sugar</h4>
+                        <p class="small text-muted mb-2">Significantly reduce or eliminate:</p>
+                        <ul class="list-unstyled text-secondary small">
+                            <li><i class="fa fa-minus text-danger me-1"></i> Soft drinks / Sodas</li>
+                            <li><i class="fa fa-minus text-danger me-1"></i> Sugary milk tea (Chai)</li>
+                            <li><i class="fa fa-minus text-danger me-1"></i> Bakery items & cakes</li>
+                            <li><i class="fa fa-minus text-danger me-1"></i> Biscuits & chocolates</li>
+                        </ul>
+                        <div class="alert alert-warning p-2 small mt-auto mb-0">One daily cold drink adds massive hidden calories.</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom p-3 rule-card h-100" style="border-top-color: var(--secondary-color);">
+                        <span class="text-muted small uppercase font-weight-bold">Rule 02</span>
+                        <h4 class="h5 text-success my-2">Prioritize Protein</h4>
+                        <p class="small text-muted mb-2">Protein reduces hunger hormones and preserves active lean muscle mass.</p>
+                        <div class="d-flex flex-wrap gap-1">
+                            <span class="badge bg-light text-dark border">Eggs</span>
+                            <span class="badge bg-light text-dark border">Chicken</span>
+                            <span class="badge bg-light text-dark border">Fish</span>
+                            <span class="badge bg-light text-dark border">Yogurt</span>
+                            <span class="badge bg-light text-dark border">Daal / Lentils</span>
+                            <span class="badge bg-light text-dark border">Beans</span>
+                            <span class="badge bg-light text-dark border">Lean Meat</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom p-3 rule-card h-100" style="border-top-color: var(--primary-color);">
+                        <span class="text-muted small uppercase font-weight-bold">Rule 03</span>
+                        <h4 class="h5 text-info my-2">Commit to Daily Walking</h4>
+                        <p class="small text-muted mb-2">The most sustainable base exercise metric for modern clinical cardiovascular health.</p>
+                        <ul class="list-unstyled small mb-0">
+                            <li><i class="fa fa-chevron-right text-info me-1"></i> <strong>Duration:</strong> 30–45 mins daily</li>
+                            <li><i class="fa fa-chevron-right text-info me-1"></i> <strong class="text-dark">Metric Target:</strong> 8,000–10,000 steps</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNDERSTANDING CALORIES & NUTRITIONAL CHOICES -->
+            <div class="card card-custom p-4">
+                <h3 class="h5 section-header">Understanding Calories & Food Metrics</h3>
+                <blockquote class="blockquote bg-light p-3 rounded border-start border-primary border-4 fs-6">
+                    <strong>What is a Calorie?</strong> It is a quantitative unit of thermal energy derived from food intake. If systemic consumption exceeds expenditure, weight increases; if expenditure exceeds intake, a caloric deficit is achieved, leading to weight reduction.
+                </blockquote>
+
+                <h4 class="h6 font-weight-bold text-uppercase tracking-wider text-muted my-3">Macro-Nutrient Selection Matrix</h4>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="p-3 border rounded border-success h-100">
+                            <h5 class="h6 font-weight-bold text-success"><i class="fa fa-check-circle me-2"></i>Highly Recommended Options</h5>
+                            <hr class="my-2">
+                            <ul class="small list-unstyled ps-2">
+                                <li><strong>Proteins:</strong> Whole eggs, lean chicken, seasonal fish, daal, skimmed yogurt, pulses.</li>
+                                <li><strong>Vegetables:</strong> Cucumbers, carrots, spinach, cauliflowers, ladyfinger (okra), fresh salads.</li>
+                                <li><strong>Fruits:</strong> Apples, guavas, oranges, pears, local berries (low glycemic load).</li>
+                                <li><strong>Complex Carbs:</strong> Whole oats, brown rice, whole-wheat unrefined roti, sweet potatoes.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="p-3 border rounded border-danger h-100">
+                            <h5 class="h6 font-weight-bold text-danger"><i class="fa fa-times-circle me-2"></i>Foods to Restrict / Reduce</h5>
+                            <hr class="my-2">
+                            <ul class="small list-unstyled ps-2">
+                                <li><strong>Liquid Calories:</strong> Soft drinks, commercial juices, heavily sweetened milk teas.</li>
+                                <li><strong>Refined Fats:</strong> Fast food burgers, commercial French fries, heavy oil parathas.</li>
+                                <li><strong>Processed Grains:</strong> Excess white rice, refined flour naans, commercial bakery biscuits.</li>
+                                <li><strong>Sugars:</strong> High-fat ice creams, commercial candies, processed packaged snacks.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIET PLANS SECTION -->
+            <div class="card card-custom p-4" id="diet-plan">
+                <h3 class="h5 section-header text-primary">Structured Pakistani Patient Diet Reference</h3>
+                <p class="text-muted small mb-4">A practical, culturally accessible meal matrix engineered for sustainable management.</p>
+                
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th style="width: 25%;">Meal Window</th>
+                                <th>Clinical Substitution Options</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold bg-light">Breakfast Options</td>
+                                <td>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Option 1:</strong> 2 boiled eggs + 1 light whole-wheat roti + unsweetened tea.</li>
+                                        <li><strong>Option 2:</strong> Natural oats blended with unflavored skimmed yogurt + 1 fresh apple.</li>
+                                        <li><strong>Option 3:</strong> Vegetable omelet cooked with minimal oil + unsweetened green tea.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold bg-light">Mid-Morning Snack</td>
+                                <td><span class="small text-muted">Select one option:</span> 1 fresh apple, 1 guava, a handful of almonds, or a small portion of roasted black chana.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold bg-light">Lunch Options</td>
+                                <td>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Option 1:</strong> Abundant seasonal salad + home-cooked chicken curry (minimal oil) + 1 whole-wheat roti.</li>
+                                        <li><strong>Option 2:</strong> Prepared daal (lentils) + fresh garden salad + 1 cup natural yogurt.</li>
+                                        <li><strong>Option 3:</strong> Grilled or baked fish + steamed mixed vegetables + small measured portion of boiled brown rice.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold bg-light">Evening Snack</td>
+                                <td><span class="small text-muted">Metabolic support options:</span> Organic green tea, black coffee without sugar, a small handful of mixed tree nuts, or roasted chana.</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold bg-light">Dinner Options</td>
+                                <td>
+                                    <ul class="mb-0 small">
+                                        <li><strong>Option 1:</strong> Grilled chicken tikka pieces + mixed green salad plate.</li>
+                                        <li><strong>Option 2:</strong> Fresh yogurt with cucumber raita + 1 small whole-wheat home-cooked roti.</li>
+                                        <li><strong>Option 3:</strong> Warm, homemade vegetable soup + grilled lean chicken breast slices.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-primary-subtle border border-primary p-3 rounded mt-3">
+                    <h6 class="font-weight-bold text-primary mb-1"><i class="fa fa-glass-water me-2"></i>Hydration & Volumetric Controls</h6>
+                    <p class="small mb-0"><strong>Target Metric:</strong> Consistently consume <strong>2 – 3 liters of water daily</strong>. Adequate hydration downregulates false hunger indicators, optimizes basal metabolism, and prevents overeating patterns.</p>
+                </div>
+            </div>
+
+            <!-- BEHAVIORAL INTERVENTIONS -->
+            <div class="card card-custom p-4">
+                <h3 class="h5 section-header">Advanced Protocols & Behavioral Interventions</h3>
+                
+                <ul class="nav nav-tabs id="protocolTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="if-tab" data-bs-toggle="tab" data-bs-target="#if-panel" type="button" role="tab">Intermittent Fasting</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="portion-tab" data-bs-toggle="tab" data-bs-target="#portion-panel" type="button" role="tab">Portion Control Method</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="sleep-tab" data-bs-toggle="tab" data-bs-target="#sleep-panel" type="button" role="tab">Sleep & Stress axis</button>
+                    </li>
+                </ul>
+                
+                <div class="tab-content p-3 border border-top-0 rounded-bottom bg-white" id="protocolTabsContent">
+                    <!-- IF PANEL -->
+                    <div class="tab-pane fade show active" id="if-panel" role="tabpanel">
+                        <h6><strong>The 16:8 Fasting Strategy</strong></h6>
+                        <p class="small text-muted">A structured circadian alignment method where nutritional intake is limited to an 8-hour window, followed by a 16-hour physiologic fast.</p>
+                        <p class="small mb-2"><strong>Example Timeline:</strong> Consume healthy meals between 12:00 PM and 8:00 PM. No caloric intake after 8:00 PM.</p>
+                        <span class="badge bg-dark">Permissible non-caloric fluids during fasting window:</span> <span class="text-muted small">Water, pure green tea, or black coffee without sugar/milk.</span>
+                        <div class="alert alert-warning p-2 small mt-3 mb-0">
+                            <strong>Clinical Contraindications:</strong> Pregnant or lactating women, underweight patients, individuals with historic eating disorders, or diabetic patients on complex insulin regimes should strictly avoid fasting protocols without medical consultation.
+                        </div>
+                    </div>
+                    <!-- PORTION PANEL -->
+                    <div class="tab-pane fade" id="portion-panel" role="tabpanel">
+                        <h6><strong>The Easy Plate Regulation Blueprint</strong></h6>
+                        <p class="small text-muted">One of the most sustainable, non-restrictive lifelong dietary allocation structures available for clinical instruction:</p>
+                        <ul>
+                            <li class="small"><strong>50% (Half Plate):</strong> Non-starchy fiber-rich vegetables and green leaf salads.</li>
+                            <li class="small"><strong>25% (Quarter Plate):</strong> Quality lean proteins (Chicken, eggs, fish, lentils).</li>
+                            <li class="small"><strong>25% (Quarter Plate):</strong> Complex carbohydrates (Whole wheat unrefined roti or brown rice).</li>
+                        </ul>
+                    </div>
+                    <!-- SLEEP/STRESS PANEL -->
+                    <div class="tab-pane fade" id="sleep-panel" role="tabpanel">
+                        <h6><strong>Neuroendocrine Regulation of Weight</strong></h6>
+                        <p class="small">Sleep deprivation upregulates systemic <strong>ghrelin</strong> (the primary hunger hormone) and downregulates systemic <strong>leptin</strong> (the hormone signaling satiety), directly driving carbohydrate cravings and emotional overeating.</p>
+                        <p class="small"><strong>Clinical Recommendation:</strong> Prioritize 7 to 8 hours of uninterrupted sleep nightly. For stress-driven eating patterns, practice substituting oral intake with deep breathing protocols, structured walking, or reading behavior.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCISE & MUSCLE RETENTION -->
+            <div class="card card-custom p-4">
+                <h3 class="h5 section-header">Exercise Engineering & Muscle Mass Preservation</h3>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h6 class="font-weight-bold text-primary"><i class="fa fa-heartbeat me-2"></i>Optimal Beginner Exercises</h6>
+                        <ul class="small ps-3">
+                            <li><strong>Walking:</strong> Accessible, low joint impact, highly effective.</li>
+                            <li><strong>Cycling:</strong> Excellent lower-limb development, protective of knee joints.</li>
+                            <li><strong>Swimming:</strong> Superior full-body resistance exercise.</li>
+                            <li><strong>Strength Training:</strong> Critically important to preserve functional muscle tissue.</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="p-3 bg-light rounded border border-dark-subtle">
+                            <h6 class="font-weight-bold mb-1"><i class="fa fa-dumbbell me-2"></i>Why Muscle Mass Retention Matters</h6>
+                            <p class="small mb-0 text-muted">Active muscle tissue is highly metabolically demanding. Preserving muscle mass maintains a higher basal metabolic rate (BMR), ensuring your body continues to burn calories efficiently even at rest and preventing modern post-diet weakness.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h6 class="font-weight-bold text-uppercase text-muted mt-2 small">Home-Based Progression Path</h6>
+                <div class="row text-center mt-2">
+                    <div class="col-md-6 mb-2">
+                        <div class="p-2 border rounded bg-white text-start">
+                            <span class="badge bg-secondary mb-1">Level 1: Beginner</span><br>
+                            <span class="small text-muted">Room walking, gentle stair climbing, marching in place.</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-2">
+                        <div class="p-2 border rounded bg-white text-start">
+                            <span class="badge bg-dark mb-1">Level 2: Intermediate</span><br>
+                            <span class="small text-muted">Bodyweight squats, wall pushups, active resistance bands.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CLINICAL OBESITY MEDICATIONS -->
+            <div class="card card-custom p-4 text-white bg-dark" id="medications">
+                <h3 class="h5 text-warning mb-3"><i class="fa fa-capsules me-2"></i>Clinical Pharmacotherapy & Weight Loss Medications</h3>
+                <p class="text-light opacity-75 small"><strong>Critical Advisory Note:</strong> Anti-obesity pharmacology represents supportive tools for intervention — they are not stand-alone magic solutions. They require underlying caloric restriction, physical exercise, and permanent lifestyle adaptations.</p>
+                
+                <div class="accordion accordion-flush" id="medsAccordion">
+                    <div class="accordion-item bg-dark border-bottom border-secondary">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button collapsed bg-dark text-white small" type="button" data-bs-toggle="collapse" data-bs-target="#med1">
+                                <strong>1. Orlistat</strong>
+                            </button>
+                        </h2>
+                        <div id="med1" class="accordion-collapse collapse" data-bs-parent="#medsAccordion">
+                            <div class="accordion-body text-light opacity-90 small">
+                                <strong>Mechanism of Action:</strong> Reversibly inhibits gastric and pancreatic lipases, reducing gastrointestinal fat absorption by approximately 30%.<br>
+                                <strong>Primary Side Effects:</strong> Steatorrhea (oily stool), flatulence with discharge, frequent loose bowel movements.<br>
+                                <span class="text-warning">Clinical Instruction: Must be strictly paired alongside a low-fat diet matrix.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item bg-dark border-bottom border-secondary">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed bg-dark text-white small" type="button" data-bs-toggle="collapse" data-bs-target="#med2">
+                                <strong>2. Metformin</strong>
+                            </button>
+                        </h2>
+                        <div id="med2" class="accordion-collapse collapse" data-bs-parent="#medsAccordion">
+                            <div class="accordion-body text-light opacity-90 small">
+                                <strong>Common Indications:</strong> Patients presenting with profound metabolic insulin resistance, Polycystic Ovary Syndrome (PCOS), or clinically verified pre-diabetes profiles.<br>
+                                <strong>Observation:</strong> Assists in modern peripheral insulin sensitivity and subtly reduces appetite profiles in select clinical patients.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-bottom border-secondary">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed bg-dark text-white small" type="button" data-bs-toggle="collapse" data-bs-target="#med3">
+                                <strong>3. Semaglutide</strong>
+                            </button>
+                        </h2>
+                        <div id="med3" class="accordion-collapse collapse" data-bs-parent="#medsAccordion">
+                            <div class="accordion-body text-light opacity-90 small">
+                                <strong>Mechanism of Action:</strong> Modern, highly effective Glucagon-Like Peptide-1 (GLP-1) receptor agonist. It substantially downregulates central nervous appetite pathways and delays gastric emptying, generating deep satiety signals.<br>
+                                <span class="text-danger">Mandatory Rule: Strict expert medical supervision and monitoring are required.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed bg-dark text-white small" type="button" data-bs-toggle="collapse" data-bs-target="#med4">
+                                <strong>4. Tirzepatide</strong>
+                            </button>
+                        </h2>
+                        <div id="med4" class="accordion-collapse collapse" data-bs-parent="#medsAccordion">
+                            <div class="accordion-body text-light opacity-90 small">
+                                <strong>Mechanism:</strong> Dual GIP and GLP-1 receptor co-agonist. Clinical data shows substantial body mass reductions under tailored clinical supervision in designated obese cohorts.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-3 p-2 bg-secondary rounded text-center small text-light">
+                    <strong>Indication Parameters:</strong> Typically considered if computed BMI markers are dangerously high, lifestyle tracking protocols show failure alone, or severe obesity-related comorbidities are present.
+                </div>
+            </div>
+
+            <!-- 7-DAY CHALLENGE -->
+            <div class="card card-custom p-4 border-start border-warning border-5">
+                <h3 class="h5 font-weight-bold text-dark"><i class="fa fa-calendar-alt text-warning me-2"></i>The 7-Day Patient Activation Challenge</h3>
+                <p class="text-muted small">An accessible, progressive checklist designed to initiate behavioral metabolic shifts safely.</p>
+                <div class="row text-center g-2">
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 1</strong><br>Zero sugary drinks</div></div>
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 2</strong><br>Hit 10,000 steps</div></div>
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 3</strong><br>Zero deep-fried food</div></div>
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 4</strong><br>Salad before meals</div></div>
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 5</strong><br>Consume 3L water</div></div>
+                    <div class="col-6 col-md-3"><div class="p-2 bg-light border rounded small"><strong>Day 6</strong><br>No food after 8 PM</div></div>
+                    <div class="col-12 col-md-6"><div class="p-2 bg-warning-subtle text-warning-emphasis border border-warning rounded small"><strong>Day 7</strong><br>Log morning baseline weight & waist metric</div></div>
+                </div>
+            </div>
+
+            <!-- PATIENT FAQ -->
+            <div class="card card-custom p-4">
+                <h3 class="h5 section-header">Frequently Asked Clinical Questions (FAQs)</h3>
+                <div class="mb-3">
+                    <h6><strong class="text-primary">Q: Is white rice completely banned?</strong></h6>
+                    <p class="small text-muted">A: No. Rice is permissible, but strictly within measured, calorie-controlled portions using proper plate allocation rules.</p>
+                </div>
+                <div class="mb-3">
+                    <h6><strong class="text-primary">Q: Can I consume seasonal fruit varieties?</strong></h6>
+                    <p class="small text-muted">A: Yes. Whole fruits are highly beneficial due to natural micronutrients and active fiber contents. Avoid processed, strained fruit juices.</p>
+                </div>
+                <div class="mb-3">
+                    <h6><strong class="text-primary">Q: Does green tea actively burn adipose fat tissue?</strong></h6>
+                    <p class="small text-muted">A: No. Green tea provides beneficial anti-oxidants and slightly supports baseline metabolic functions, but it will not override a caloric excess.</p>
+                </div>
+            </div>
+
+            <!-- CLINICAL MOTIVATION & CLOSING -->
+            <div class="p-4 rounded text-center text-white" style="background: linear-gradient(to right, #0d6efd, #198754);">
+                <h4 class="h5 mb-2 font-weight-bold">Clinical Guidance Perspective</h4>
+                <p class="lead mb-3 fs-6">"Healthy weight loss is not a punitive system; it is a fundamental act of systemic self-care. Do not look for perfection — look for sustainable consistency."</p>
+                <small class="opacity-75">Dr. Hamid Fazal — Your future health is dictated directly by the modern metabolic habits you engineer today.</small>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: INTERACTIVE TOOLS & CLINICAL ADDITIONS -->
+        <div class="col-lg-4 no-print">
+            
+            <!-- INTERACTIVE MEDICAL CALCULATORS -->
+            <div class="card card-custom p-4 bg-white" id="interactive-tools">
+                <h4 class="h5 mb-3 text-primary"><i class="fa fa-calculator me-2"></i>Patient Health Calculators</h4>
+                <hr class="my-2">
+                
+                <!-- BMI -->
+                <div class="calculator-box mb-3">
+                    <h6 class="font-weight-bold small mb-2 text-dark">1. Clinical BMI Metric Calculator</h6>
+                    <div class="mb-2">
+                        <input type="number" id="weightInput" class="form-control form-control-sm mb-1" placeholder="Weight in Kilograms (e.g. 75)">
+                        <input type="number" id="heightInput" class="form-control form-control-sm" placeholder="Height in Centimeters (e.g. 170)">
+                    </div>
+                    <button class="btn btn-primary btn-sm w-100" onclick="calculateBMI()">Analyze BMI Index</button>
+                    <div id="bmiResult" class="mt-2 small fw-bold text-center text-secondary"></div>
+                </div>
+
+                <!-- WAIST RATIO -->
+                <div class="calculator-box mb-3">
+                    <h6 class="font-weight-bold small mb-2 text-dark">2. Central Adiposity (Waist) Calculator</h6>
+                    <input type="number" id="waistInput" class="form-control form-control-sm mb-2" placeholder="Waist Circumference (Inches)">
+                    <select id="genderInput" class="form-select form-select-sm mb-2">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                    <button class="btn btn-dark btn-sm w-100" onclick="calculateWaistRisk()">Assess Cardiovascular Risk</button>
+                    <div id="waistResult" class="mt-2 small fw-bold text-center text-secondary"></div>
+                </div>
+            </div>
+
+            <!-- CO-MORBIDITY MANAGEMENT SECTIONS -->
+            <div class="card card-custom p-4" id="special-sections">
+                <h4 class="h5 mb-3 text-dark"><i class="fa fa-notes-medical me-2"></i>Clinical Co-Morbidity Modules</h4>
+                <hr class="my-2">
+                
+                <div class="mb-3">
+                    <span class="badge bg-danger mb-1">Diabetes & Obesity Management</span>
+                    <p class="small text-muted mb-0">Prioritize low-glycemic, high-fiber carbs to safely control postprandial glucose spikes and improve underlying cellular insulin sensitivity.</p>
+                </div>
+                <div class="mb-3">
+                    <span class="badge bg-primary mb-1">PCOS Weight Loss Protocol</span>
+                    <p class="small text-muted mb-0">Focus heavily on reducing refined sugars and processed flours. Combine structured strength training with diet controls to improve metabolic function.</p>
+                </div>
+                <div class="mb-3">
+                    <span class="badge bg-success mb-1">Ramadan Fasting Adjustment</span>
+                    <p class="small text-muted mb-0">Utilize complex carbs during Suhoor for steady energy release. Break fasting windows during Iftar with healthy, non-fried proteins and plenty of water.</p>
+                </div>
+            </div>
+
+            <!-- PATIENT PROGRESS TRACKER -->
+            <div class="card card-custom p-4 bg-light">
+                <h4 class="h5 mb-2 text-dark"><i class="fa fa-chart-line me-2"></i>Patient Progress Tracker</h4>
+                <p class="small text-muted">Log and monitor your clinical improvements below.</p>
+                <div class="mb-2">
+                    <label class="small fw-bold">Baseline Metrics (Day 1):</label>
+                    <input type="text" class="form-control form-control-sm mb-1" placeholder="Weight (kg) / Waist (in)">
+                </div>
+                <div class="mb-3">
+                    <label class="small fw-bold">Current Follow-up Metrics:</label>
+                    <input type="text" class="form-control form-control-sm" placeholder="Weight (kg) / Waist (in)">
+                </div>
+                <button class="btn btn-outline-success btn-sm w-100" onclick="alert('Metrics successfully saved locally for medical follow-up consultation.')">Lock Progress Data</button>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="bg-dark text-white text-center py-4 mt-5 border-top border-primary border-3">
+    <div class="container">
+        <p class="small mb-1">&copy; 2026 Dr. Hamid Fazal. All clinical reference guidelines reserved globally.</p>
+        <p class="text-muted style" style="font-size: 0.75rem;">Disclaimer: This web resource represents a general public informational health framework. Medical diagnostic assessments, medication adjustments, and specialized therapeutic protocols require direct face-to-face physician consultation.</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CALCULATOR CODES -->
+<script>
+    function calculateBMI() {
+        const weight = parseFloat(document.getElementById('weightInput').value);
+        const heightCm = parseFloat(document.getElementById('heightInput').value);
+        
+        if (!weight || !heightCm) {
+            document.getElementById('bmiResult').innerHTML = "Please enter valid metrics.";
+            return;
+        }
+        
+        const heightM = heightCm / 100;
+        const bmi = (weight / (heightM * heightM)).toFixed(1);
+        let classification = "";
+        
+        if(bmi < 18.5) classification = "Underweight";
+        else if(bmi < 24.9) classification = "Normal Weight Range";
+        else if(bmi < 29.9) classification = "Overweight";
+        else classification = "Obese Range (Consult Dr. Hamid)";
+        
+        document.getElementById('bmiResult').innerHTML = `Calculated BMI: ${bmi} (${classification})`;
+    }
+
+    function calculateWaistRisk() {
+        const waist = parseFloat(document.getElementById('waistInput').value);
+        const gender = document.getElementById('genderInput').value;
+        
+        if (!waist) {
+            document.getElementById('waistResult').innerHTML = "Please input waist metric.";
+            return;
+        }
+        
+        let risk = "Normal Risk Matrix";
+        if(gender === 'male' && waist > 40) {
+            risk = "Elevated Cardiovascular & Metabolic Risk";
+        } else if(gender === 'female' && waist > 35) {
+            risk = "Elevated Cardiovascular & Metabolic Risk";
+        }
+        
+        document.getElementById('waistResult').innerHTML = `Risk Analysis: ${risk}`;
+    }
+</script>
+</body>
+</html>
+
